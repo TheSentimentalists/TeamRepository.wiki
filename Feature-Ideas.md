@@ -18,7 +18,10 @@ The users experience/what they can do
 - Display the article image
 
 # Backend
-What is possible on the backend?
+- Receive an URL
+- Check the URL Polarity & Subjectivity (TextBlob)
+- Check the URL Reliability (Gate Source Credibility API)
+- Return the results to the Front End
 
 ## Ingestion
 - Receive a raw text block 
@@ -34,6 +37,11 @@ What is possible on the backend?
 - Retrieve the credibility score for a website from GATE API
 - Extract a summary of the article using newspaper
 - Extract keywords from the article using newspaper
+- Cross-Analysis of Docs (Spacy library)
+- others:
+   - Show article image 
+   - Show translation to a different language (get language as input)
+   - Search feature: user can type a work to check if it exists in the document
 
 # Infrastructure
 How it all glues together
