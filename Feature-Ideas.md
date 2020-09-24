@@ -17,6 +17,7 @@ The users experience/what they can do
 - Display the analysis outcome
 - Display the article text
 - Display the article image
+- Search feature: user can type a work to check if it exists in the document
 
 # Backend
 - Receive an URL
@@ -40,10 +41,12 @@ The users experience/what they can do
 - Extract a summary of the article using newspaper
 - Extract keywords from the article using newspaper
 - Cross-Analysis of Docs (Spacy library)
-- others:
-   - Show article image 
-   - Show translation to a different language (get language as input)
-   - Search feature: user can type a work to check if it exists in the document
+- Extract a URL for the article image 
+- Translate to a different language (get language as input)
+
+## Output
+- Generate a single 'bias score' based on output scores
+- Return individual results scores
 
 # Infrastructure
 How it all glues together
