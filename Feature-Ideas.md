@@ -38,6 +38,7 @@ The users experience/what they can do
 ## Analysis
 - Calculate the polarity/subjectivity score for a piece of text
 - Retrieve the credibility score for a website from GATE API
+- Check GATE API Generic Opinion Mining (sentiment analysis - polarity, score, sarcasm, etc)
 - Extract a summary of the article using newspaper
 - Extract keywords from the article using newspaper
 - Cross-Analysis of Docs (Spacy library)
