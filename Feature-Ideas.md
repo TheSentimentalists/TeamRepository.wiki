@@ -5,6 +5,7 @@ The users experience/what they can do
 
 ## Input
 - Enter a URL
+- Validate the URL format/show an error if it's not a URL
 - Enter a text block
 - Upload a document (what format?)
 
@@ -26,6 +27,7 @@ The users experience/what they can do
 ## Ingestion
 - Receive a raw text block 
 - Receive a URL
+- Validate the URL format/show an error if it's not a URL
 - Extract the 'article' from the webpage
 - Reject non-article type pages
 - Retrieve a web page's contents
