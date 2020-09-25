@@ -21,8 +21,15 @@ The users experience/what they can do
 
 # Backend
 - Receive an URL
-- Check the URL Polarity & Subjectivity (TextBlob)
-- Check the URL Reliability (Gate Source Credibility API)
+- Analyse the URL with TextBlob, outputs are:
+   - Polarity (-1 to 1)
+   - Subjectivity (0 to 1)
+- Analyse the URL Reliability with Gate Source Credibility API, outputs are:
+   - "-1" (if no rating available)
+   OR
+   - URL Reliability (0 to 100)
+   - Rating Source (Media Bias/Fact Check, or others)
+   - URL Category (UNSpecified, left, left center, center, right center, right, pro science, Conspiracy, fake news, clickbait, Conservative, fake, Liberal, Satire, and unreliable. 
 - Return the results to the Front End
 
 ## Ingestion
