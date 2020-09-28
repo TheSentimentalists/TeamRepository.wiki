@@ -21,6 +21,7 @@ The users experience/what they can do
 
 # Backend
 - Receive an URL
+- Validate the URL - returns an error msg in case URL in not valid
 - Analyse the URL with TextBlob, outputs are:
    - Polarity (-1 to 1)
    - Subjectivity (0 to 1)
