@@ -1,18 +1,18 @@
 A tracker of 'ideas' for the final product - these will eventually be assigned into milestones to help us build an MVP and future iterations.
 
 # Frontend
-The users experience/what they can do
+The users experience/what they can do, broken into three phases: input (entering the URL, doc or article info), processing (sending that input to the backend and waiting for a response), output (showing results returned from the backend).
 
-## Input
+## _Input_
 - Enter a URL
 - Validate the URL format/show an error if it's not a URL
 - Enter a text block
 - Upload a document (what format?)
 
-### Processing
+### _Processing_
 - Show a 'processing'/loading page
 
-### Output
+### _Output_
 - Display the 'bias score'
 - Display the analysis outcome
 - Display the article text
@@ -20,9 +20,9 @@ The users experience/what they can do
 - Search feature: user can type a work to check if it exists in the document
 
 # Backend
-Summary of features we could implement in the backend
+Summary of features we could implement in the backend, broken down into the three backend phases: ingestion (getting the article), analysis (process the article to get various results) and output (collate and calculate summary results to return to the front end).
 
-### Ingestion
+### _Ingestion_
 - Receive a raw text block 
 - Receive a URL
 - Validate the URL format/show an error if it's not a URL
@@ -32,7 +32,7 @@ Summary of features we could implement in the backend
 - Receive a document
 - Convert document into processable text
 
-### Analysis
+### _Analysis_
 - Analyse the URL with TextBlob, outputs are:
    - Polarity (-1 to 1)
    - Subjectivity (0 to 1)
@@ -47,7 +47,7 @@ Summary of features we could implement in the backend
 - Extract a URL for the article image 
 - Translate to a different language (get language as input)
 
-### Output
+### _Output_
 - Generate a single 'bias score' based on output scores
 - Return individual results scores
 
