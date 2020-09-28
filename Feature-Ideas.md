@@ -9,10 +9,10 @@ The users experience/what they can do
 - Enter a text block
 - Upload a document (what format?)
 
-## Processing
+### Processing
 - Show a 'processing'/loading page
 
-## Output
+### Output
 - Display the 'bias score'
 - Display the analysis outcome
 - Display the article text
@@ -20,18 +20,9 @@ The users experience/what they can do
 - Search feature: user can type a work to check if it exists in the document
 
 # Backend
-- Receive an URL
-- Validate the URL - returns an error msg in case URL in not valid
-- Analyse the URL with TextBlob, outputs are:
-   - Polarity (-1 to 1)
-   - Subjectivity (0 to 1)
-- Analyse the URL Reliability with Gate Source Credibility API ("-1" if no rating available!), outputs are:
-   - URL Reliability (0 to 100)
-   - Rating Source (Media Bias/Fact Check, or others)
-   - URL Category (UNSpecified, left, left center, center, right center, right, pro science, Conspiracy, fake news, clickbait, Conservative, fake, Liberal, Satire, and unreliable. 
-- Return the results to the Front End
+Summary of features we could implement in the backend
 
-## Ingestion
+### Ingestion
 - Receive a raw text block 
 - Receive a URL
 - Validate the URL format/show an error if it's not a URL
@@ -41,9 +32,14 @@ The users experience/what they can do
 - Receive a document
 - Convert document into processable text
 
-## Analysis
-- Calculate the polarity/subjectivity score for a piece of text
-- Retrieve the credibility score for a website from GATE API
+### Analysis
+- Analyse the URL with TextBlob, outputs are:
+   - Polarity (-1 to 1)
+   - Subjectivity (0 to 1)
+- Analyse the URL Reliability with Gate Source Credibility API ("-1" if no rating available!), outputs are:
+   - URL Reliability (0 to 100)
+   - Rating Source (Media Bias/Fact Check, or others)
+   - URL Category (UNSpecified, left, left center, center, right center, right, pro science, Conspiracy, fake news, clickbait, Conservative, fake, Liberal, Satire, and unreliable. 
 - Check GATE API Generic Opinion Mining (sentiment analysis - polarity, score, sarcasm, etc)
 - Extract a summary of the article using newspaper
 - Extract keywords from the article using newspaper
@@ -51,7 +47,7 @@ The users experience/what they can do
 - Extract a URL for the article image 
 - Translate to a different language (get language as input)
 
-## Output
+### Output
 - Generate a single 'bias score' based on output scores
 - Return individual results scores
 
