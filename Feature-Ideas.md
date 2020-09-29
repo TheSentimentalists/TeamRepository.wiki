@@ -1,39 +1,20 @@
 A tracker of 'ideas' for the final product - these will eventually be assigned into milestones to help us build an MVP and future iterations.
 
-# MoSCoW Analysis
+# Milestones (MoSCoW)
 ## MUST
-### Frontend
-- INPUT: User enters a URL
-- INPUT: User presses 'enter'
-- PROCESSING: URL is submitted to the API
-- OUTPUT: Progressbar-style 'Bias Score', Green/Red, 0-100
-
-### Backend
-
-### Infrastructure
+- FRONTEND: User enters a URL
+- FRONTEND: User presses 'enter'
+- FRONTEND: URL is submitted to the API
+- FRONTEND: Progressbar-style 'Bias Score', Green/Red, 0-100
 
 ## SHOULD
-### Frontend
-- 'Processing'/Loading Page
-
-### Backend
-
-### Infrastructure
+- FRONTEND: 'Processing'/Loading Page
 
 ## COULD
-### Frontend
-
-### Backend
-
-### Infrastructure
 
 ## WON'T
-### Frontend
 
-### Backend
-
-### Infrastructure
-
+***
 
 # Frontend
 The users experience/what they can do, broken into three phases: input (entering the URL, doc or article info), processing (sending that input to the backend and waiting for a response), output (showing results returned from the backend).
