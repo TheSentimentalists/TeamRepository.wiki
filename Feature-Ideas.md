@@ -2,17 +2,30 @@ A tracker of 'ideas' for the final product - these will eventually be assigned i
 
 # Milestones (MoSCoW)
 ## MUST
-- FRONTEND: User enters a URL
-- FRONTEND: User presses 'enter'
+- FRONTEND: Input box to enter a URL
+- FRONTEND: Button to submit URL
 - FRONTEND: URL is submitted to the API
-- FRONTEND: Progressbar-style 'Bias Score', Green/Red, 0-100
+- FRONTEND: Receive a result from the API
+- FRONTEND: Display Polarity/Subjectivity separately
 
 ## SHOULD
-- FRONTEND: 'Processing'/Loading Page
+#### SHOULD SOON
+- FRONTEND: Progressbar-style 'Bias Score', Green/Red, 0-100
+- FRONTEND: Receive an error from the API
+
+#### SHOULD LATER
+- FRONTEND: Validate the URL format/show an error if it's not a URL
+- FRONTEND: 'Processing' Icon/Loading Page
+- FRONTEND: Display the article text alongside the result
 
 ## COULD
+- FRONTEND: Display article summary
+- FRONTEND: Display the article 'header' image
 
 ## WON'T
+- FRONTEND: Upload a document
+- FRONTEND: Enter a text block
+- FRONTEND: Document search
 
 ***
 
