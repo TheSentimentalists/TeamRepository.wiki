@@ -3,7 +3,7 @@ A tracker of 'ideas' for the final product - these will eventually be assigned i
 # Frontend
 The users experience/what they can do, broken into three phases: input (entering the URL, doc or article info), processing (sending that input to the backend and waiting for a response), output (showing results returned from the backend).
 
-## _Input_
+### _Input_
 - Enter a URL
 - Validate the URL format/show an error if it's not a URL
 - Enter a text block
