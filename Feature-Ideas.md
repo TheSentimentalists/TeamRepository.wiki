@@ -4,12 +4,27 @@ A tracker of 'ideas' for the final product - these will eventually be assigned i
 ## MUST
 - FRONTEND: Input box to enter a URL
 - FRONTEND: Button to submit URL
+- API: Create a PUT /analyse endpoint to submit URLs, return a requestID
 - FRONTEND: URL is submitted to the API
-- FRONTEND: Receive a result from the API
-- FRONTEND: Display Polarity/Subjectivity separately
+- API: Accept URL submitted, store it in the database, and pass to the backend
+- API: Return the 'requestid' to the frontend
+- BACKEND: Receive the submitted URL
+- BACKEND: Verify the URL is correctly formatted
+- BACKEND: Validate the results of the credibility score
+- BACKEND: Call to GATE API to retrieve credibility score, source and category
+- BACKEND: Store the GATE API results in the database
+- BACKEND: Return the results to the database
+- API: Create an /analyse/<requestid> endpoint to retrieve results
+- FRONTEND: Poll the API for the result
+- API: Retrieves the result from the DB to return to the frontend
+- FRONTEND: Display a 'credibility score'
 
 ## SHOULD
 #### SHOULD SOON
+- BACKEND: Retrieve the article text from the URL
+- BACKEND: Store the article text, summary and metadata in the DB
+- BACKEND: Sentiment (Polarity/Subjectivity) Analysis
+- FRONTEND: Display Polarity/Subjectivity separately
 - FRONTEND: Progressbar-style 'Bias Score', Green/Red, 0-100
 - FRONTEND: Receive an error from the API
 
@@ -19,6 +34,7 @@ A tracker of 'ideas' for the final product - these will eventually be assigned i
 - FRONTEND: Display the article text alongside the result
 
 ## COULD
+- BACKEND: Store the article image link in the DB
 - FRONTEND: Display article summary
 - FRONTEND: Display the article 'header' image
 
